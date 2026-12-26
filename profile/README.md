@@ -1,12 +1,10 @@
-<img src="banner-school.png" alt="Рідна школа, українська суботня школа в Лос-Анджелесі" width="100%">
+<img src="https://raw.githubusercontent.com/ridnashkola/.github/main/profile/banner-school.png" alt="Рідна школа, українська суботня школа в Лос-Анджелесі" width="100%">
 
 Рідна школа навчає дітей української мови, історії та культури вже понад 50 років. Це неприбуткова організація, яку тримають учителі й батьки-волонтери.
 
-| | |
-|---|---|
-| **Коли** | Щосуботи, 9:00–13:00, з вересня до травня |
-| **Де** | 4315 Melrose Ave, Los Angeles, CA 90029 |
-| **Сайт** | [ridnashkola.us](https://ridnashkola.us) |
+| Коли | Де | Сайт |
+|---|---|---|
+| Щосуботи, 9:00–13:00, з вересня до травня | 4315 Melrose Ave, Los Angeles, CA 90029 | [ridnashkola.us](https://ridnashkola.us) |
 
 ## English
 
